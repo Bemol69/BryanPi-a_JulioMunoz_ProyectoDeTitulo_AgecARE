@@ -1,5 +1,40 @@
 [
   {
+    "fecha": "2026-11-30",
+    "titulo": "Listas de evidencias al día",
+    "resumen": "Las listas de las carpetas de evidencias individuales mostraban como faltantes archivos que ya estaban en el repositorio.",
+    "areas": [
+      {
+        "nombre": "Evidencias",
+        "items": [
+          "Marcados como subidos los documentos 1.3, 2.2 y 3.1 de Julio Muñoz en las listas de las Fases 1, 2 y 3."
+        ]
+      }
+    ],
+    "pasos_manuales": []
+  },
+  {
+    "fecha": "2026-11-24",
+    "titulo": "Presentación final y Formativa Fase 1",
+    "resumen": "Se agregaron las evidencias grupales que faltaban y las evidencias individuales pendientes de Julio Muñoz.",
+    "areas": [
+      {
+        "nombre": "Evidencias grupales",
+        "items": [
+          "Presentación final del proyecto en Fase 3/Evidencias Grupales, con las cifras de pruebas actualizadas.",
+          "Formativa Fase 1 (1.4_APT122_FormativaFase1.docx): definición del Proyecto APT con formato Duoc UC."
+        ]
+      },
+      {
+        "nombre": "Evidencias individuales",
+        "items": [
+          "Documentos 1.3, 2.2 y 3.1 de Julio Muñoz."
+        ]
+      }
+    ],
+    "pasos_manuales": []
+  },
+  {
     "fecha": "2026-11-22",
     "titulo": "Documentación técnica y orden del repositorio para la evaluación",
     "resumen": "Se corrigieron las observaciones de la revisión de evidencias del profesor: estructura de carpetas, nombres de archivos, documentación técnica faltante y autoría en Git.",

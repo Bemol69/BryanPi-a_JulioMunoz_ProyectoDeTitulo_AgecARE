@@ -10,4 +10,4 @@ Nombre de cada archivo: `Apellido_Nombre_1.X_APT122_*.docx`.
 **Julio Muñoz Rojas**
 - [x] `Munoz_Julio_1.1_APT122_AutoevaluacionCompetenciasFase1.docx`
 - [x] `Munoz_Julio_1.2_APT122_DiarioReflexionFase1.docx`
-- [ ] `Munoz_Julio_1.3_APT122_AutoevaluacionFase1.docx`
+- [x] `Munoz_Julio_1.3_APT122_AutoevaluacionFase1.docx`
