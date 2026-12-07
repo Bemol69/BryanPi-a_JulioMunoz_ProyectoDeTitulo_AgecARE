@@ -1,5 +1,20 @@
 [
   {
+    "fecha": "2026-12-07",
+    "titulo": "Autoevaluación Fase 3 de Bryan Piña",
+    "resumen": "Se agregó la autoevaluación de la presentación del Proyecto APT (3.2) y se entregaron en Campus Virtual las evidencias que el profesor pidió cargar en el AVA.",
+    "areas": [
+      {
+        "nombre": "Evidencias",
+        "items": [
+          "Pina_Bryan_3.2_APT122_AutoevaluacionFase3.docx en Fase 3/Evidencias Individuales.",
+          "Lista de evidencias de la Fase 3 actualizada con la 3.2 de cada integrante."
+        ]
+      }
+    ],
+    "pasos_manuales": []
+  },
+  {
     "fecha": "2026-11-30",
     "titulo": "Listas de evidencias al día",
     "resumen": "Las listas de las carpetas de evidencias individuales mostraban como faltantes archivos que ya estaban en el repositorio.",
